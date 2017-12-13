@@ -1,4 +1,4 @@
-# Welcome to Data structures & Algorithms (Python/Java)
+# Data structures & Algorithms (Python/Java)
 Here are the topics covered - 
 
 - Tree
