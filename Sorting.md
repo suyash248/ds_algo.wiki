@@ -1,0 +1,5 @@
+* [Bubble sort](https://github.com/suyash248/ds_algo/blob/master/Sorting/sort/bubble/BubbleSort.java)
+* [Insertion sort](https://github.com/suyash248/ds_algo/blob/master/Sorting/sort/insertion/InsertionSort.java)
+* [Selection sort](https://github.com/suyash248/ds_algo/blob/master/Sorting/sort/selection/SelectionSort.java)
+* [Merge sort](https://github.com/suyash248/ds_algo/blob/master/Sorting/sort/merge/MergeSort.java)
+* [Quick sort](https://github.com/suyash248/ds_algo/blob/master/Sorting/sort/quick/QuickSort.java)
