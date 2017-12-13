@@ -1,4 +1,4 @@
-#### Index
+#### Data structures & Algorithms (Python Java)
 
 - [Tree](https://github.com/suyash248/ds_algo/wiki/Tree)
 - [Array](https://github.com/suyash248/ds_algo/wiki/Array)
