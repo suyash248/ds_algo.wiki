@@ -1,6 +1,4 @@
-# Data structures & Algorithms (Python/Java)
-
-Here are the topics covered - 
+#### Index
 
 - [Tree](https://github.com/suyash248/ds_algo/wiki/Tree)
 - [Array](https://github.com/suyash248/ds_algo/wiki/Array)
