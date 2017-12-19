@@ -1,1 +1,2 @@
 * [To find out the number of BSTs can be formed with 'n' sorted elements/keys](https://github.com/suyash248/ds_algo/blob/master/DynamicProgramming/numberOfTrees.py)
+* [Check if array can be partitioned into two subsets such that the sum of elements in both subsets is same](https://github.com/suyash248/ds_algo/blob/master/DynamicProgramming/equalSumSubsets.py)
