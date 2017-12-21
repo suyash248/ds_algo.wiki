@@ -3,6 +3,7 @@
 - [Tree](https://github.com/suyash248/ds_algo/wiki/Tree)
 - [Array](https://github.com/suyash248/ds_algo/wiki/Array)
 - [Linked list](https://github.com/suyash248/ds_algo/wiki/Linked-list)
+- [Heap](https://github.com/suyash248/ds_algo/wiki/Heap)
 - [Hashtable](https://github.com/suyash248/ds_algo/wiki/Hashtable)
 - [Queue](https://github.com/suyash248/ds_algo/wiki/Queue)
 - [Searching](https://github.com/suyash248/ds_algo/wiki/Searching)
