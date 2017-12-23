@@ -10,6 +10,8 @@
 * [The longest sub-array having equal numbers of 0s and 1s](https://github.com/suyash248/ds_algo/blob/master/Array/maxSubarrayWithEqualZerosAndOnes.py)
 * [Maximum product sub-array & minimum product sub-array](https://github.com/suyash248/ds_algo/blob/master/Array/maxAndMinProductSubArray.py)
 * [Form largest number by re-arranging array elements](https://github.com/suyash248/ds_algo/blob/master/Array/formLargestNumber.py)
+* [Find element in row-wise & col-wise sorted matrix](https://github.com/suyash248/ds_algo/blob/master/Array/searchInSortedMatrix.py)
+* [Given prices in increasing order of time, buy, sell & maximize profit](https://github.com/suyash248/ds_algo/blob/master/Array/maximizeProfit.py)
 
 
 
