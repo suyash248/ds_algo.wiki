@@ -9,6 +9,8 @@
 * [Cutting rod into pieces to maximize profit](https://github.com/suyash248/ds_algo/blob/master/DynamicProgramming/cuttingRodIntoPieces.py)
 * [Square sub-matrix with maximum consecutive 1's](https://github.com/suyash248/ds_algo/blob/master/DynamicProgramming/squareSubMatrixWithMaximumOnes.py)
 * [Minimum jump(s) required to reach at the end of array](https://github.com/suyash248/ds_algo/blob/master/DynamicProgramming/minJumpsToReachEnd.py)
+* [Ugly numbers](https://github.com/suyash248/ds_algo/blob/master/DynamicProgramming/uglyNumbers.py)
+* [Super-Ugly numbers](https://github.com/suyash248/ds_algo/blob/master/DynamicProgramming/superUglyNumbers.py)
 
 
 
