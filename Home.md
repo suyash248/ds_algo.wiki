@@ -4,7 +4,7 @@
 - [Array](https://github.com/suyash248/ds_algo/wiki/Array)
 - [Dynamic programming](https://github.com/suyash248/ds_algo/wiki/Dynamic-Programming)
 - [Heap](https://github.com/suyash248/ds_algo/wiki/Heap)
-- [Hashtable](https://github.com/suyash248/ds_algo/wiki/Hashtable)
+- [Misc](https://github.com/suyash248/ds_algo/wiki/Misc)
 - [Queue](https://github.com/suyash248/ds_algo/wiki/Queue)
 - [Searching](https://github.com/suyash248/ds_algo/wiki/Searching)
 - [Sorting](https://github.com/suyash248/ds_algo/wiki/Sorting)
