@@ -16,6 +16,7 @@
 * [All combinations of input sequence](https://github.com/suyash248/ds_algo/blob/master/Array/allCombinations.py)
 * [All permutations of input sequence](https://github.com/suyash248/ds_algo/blob/master/Array/allPermutations.py)
 * [Next greater elements](https://github.com/suyash248/ds_algo/blob/master/Array/nextGreater.py)
+* [Next greatest elements](https://github.com/suyash248/ds_algo/blob/master/Array/nextGreatest.py)
 
 
 
