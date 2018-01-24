@@ -11,4 +11,4 @@
   * [Queue](https://github.com/suyash248/ds_algo/wiki/queue)
   * [Linked list](https://github.com/suyash248/ds_algo/wiki/linked-list)
   * [Misc](https://github.com/suyash248/ds_algo/wiki/misc)
-* [How to run?](https://github.com/suyash248/ds_algo/wiki/how-to-run)
+* [How to run?](https://github.com/suyash248/ds_algo/wiki/How-to-run%3F)
