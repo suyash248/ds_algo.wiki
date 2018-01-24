@@ -1,2 +1,2 @@
 * [Trie - Insert, Search, Prefix-Search, Delete](https://github.com/suyash248/ds_algo/blob/master/Trie/trie.py)
-* [Contacts list - Add, search, prefix search, count, delete](https://github.com/suyash248/ds_algo/blob/master/Trie/contacts_list.py)
+* [Contacts list - Add, search, prefix search(autocomplete), count, delete](https://github.com/suyash248/ds_algo/blob/master/Trie/contacts_list.py)
