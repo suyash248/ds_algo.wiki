@@ -17,6 +17,6 @@
 * [All permutations of input sequence](https://github.com/suyash248/ds_algo/blob/master/Array/allPermutations.py)
 * [Next greater elements](https://github.com/suyash248/ds_algo/blob/master/Array/nextGreater.py)
 * [Next greatest elements](https://github.com/suyash248/ds_algo/blob/master/Array/nextGreatest.py)
-
-
+* [Checks if number is prime](https://github.com/suyash248/ds_algo/blob/master/Array/isPrime.py)
+* [Leader(s) in array](https://github.com/suyash248/ds_algo/blob/master/Array/leader.py)
 
