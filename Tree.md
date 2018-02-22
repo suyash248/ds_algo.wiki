@@ -7,7 +7,7 @@
 * [Distance between root & any arbitrary node](https://github.com/suyash248/ds_algo/blob/master/Tree/distanceFromRoot.py)
 * [Inorder successor & predecessor](https://github.com/suyash248/ds_algo/blob/master/Tree/inorderSuccessorPredecessor.py)
 * [To check whether binary is balanced](https://github.com/suyash248/ds_algo/blob/master/Tree/isBalanced.py)
-* [Path with sum equals to given sum](https://github.com/suyash248/ds_algo/blob/master/Tree/isSumEqual.py)
+* [Path with sum equals to given sum](https://github.com/suyash248/ds_algo/blob/master/Tree/pathWithGivenSum.py)
 * [Tree views - Top, Left, Bottom, Right](https://github.com/suyash248/ds_algo/blob/master/Tree/treeViews.py)
 * [LCA - Lowest Common Ancestor](https://github.com/suyash248/ds_algo/blob/master/Tree/lowestCommonAncestor.py)
 * [To check whether binary trees are mirror of each other](https://github.com/suyash248/ds_algo/blob/master/Tree/mirror.py)
