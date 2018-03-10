@@ -1,3 +1,5 @@
+* [Serialization & Deserialization - Binary Tree](https://github.com/suyash248/ds_algo/blob/master/Tree/treeSerialization.py)
+* [Serialization & Deserialization - Binary Search Tree](https://github.com/suyash248/ds_algo/blob/master/Tree/bstSerialization.py)
 * [Check if tree is BST](https://github.com/suyash248/ds_algo/blob/master/Tree/isBST.py)
 * [Path(s) from root to leaves](https://github.com/suyash248/ds_algo/blob/master/Tree/allPathsRootToLeaves.py)
 * [Pair(s) with sum equals to given sum](https://github.com/suyash248/ds_algo/blob/master/Tree/pairsWithGivenSum.py)
