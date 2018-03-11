@@ -6,6 +6,7 @@
   * [Dynamic programming](https://github.com/suyash248/ds_algo/wiki/dynamic-programming)
   * [Searching](https://github.com/suyash248/ds_algo/wiki/searching)
   * [Sorting](https://github.com/suyash248/ds_algo/wiki/sorting)
+  * [Backtracking](https://github.com/suyash248/ds_algo/wiki/backtracking)
   * [Heap](https://github.com/suyash248/ds_algo/wiki/heap)
   * [Trie](https://github.com/suyash248/ds_algo/wiki/trie)
   * [Queue](https://github.com/suyash248/ds_algo/wiki/queue)
