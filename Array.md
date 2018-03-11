@@ -26,6 +26,5 @@
 * [Minimum from Stack in constant O(1) time](https://github.com/suyash248/ds_algo/blob/master/Array/minInStack.py)
 * [Minimum steps to reach a destination](https://github.com/suyash248/ds_algo/blob/master/Array/minMovesToTarget.py)
 * [Stock-Span problem](https://github.com/suyash248/ds_algo/blob/master/Array/stockSpanProblem.py)
-
-
+* [Median of two sorted arrays](https://github.com/suyash248/ds_algo/blob/master/Array/medianOfSortedArrays.py)
 
